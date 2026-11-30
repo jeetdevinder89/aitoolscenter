@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-23T19:46:04.001Z",
+  "generatedAt": "2026-11-30T20:45:41.628Z",
   "timeoutMs": 6000,
   "retries": 2,
   "concurrency": 8,
   "total": 108,
-  "healthy": 90,
-  "failed": 18,
+  "healthy": 82,
+  "failed": 26,
   "failures": [
     {
       "source": "tool",
@@ -186,6 +186,86 @@
       "method": "HEAD/GET",
       "attempts": 3,
       "error": "HTTP 404"
+    },
+    {
+      "source": "news",
+      "label": "Cars24 unveils 32 AI tools, replaces Salesforce, Zendesk",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3FTV082bnc1ZU5pRHBkSEM2QUxfdy1NVktlWDl6YzdfMVNCTkRNcVBtVFJISW9pS0FXUjViNVg0LTFZRVJNcjdaM3lYaXB6ZGxIQU5wMHNGQ2hGM1NUSHYtX3ltUGZsVWVsTmQ1ZDYyRUxrLVJVem1pX09xSzlSOFhOalpvS080N2NwTUZaMA?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
+    },
+    {
+      "source": "news",
+      "label": "Separating parents warned of risks of relying on AI for legal advice",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWtRQXZ6VjQtWWRlSUNKZGZKa3lxZ3BjLUpLZkgxdlltWS05bnVnZDVTY2M0OTJFZEtjTjlzQ09paHh3eFJISmRqUWYtc0Uwb1ZkWGU5VVRVWEsyZGFnNlVncFJyZmowNEFwQ1UzVUFieVlzN2tvQ3BYbTVXcDJFOGRaM1RXYmpobTdpV3NDOFlKMGxRTjNNd25n?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
+    },
+    {
+      "source": "news",
+      "label": "3 Ways AI Promises to Redefine Neuroendovascular Workflow and Decision Support",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN19HaE1TZ09DcFlUVDV2eHFiWU92b1MwWHRteEVGc3dRNFlQcFVzUVcwUUVoUDlObTkwY0RiNmpXbV9HNVdGSXE2M19qR2NackV5VElXdHBROWFJZGlNQWx6M0Q3d0ZNcVhTT2lxelFWX0tySjBqOVRGUVJaMml6bUM4QWk3LUotcUVjS0ZrSGVLRGR4a3c?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
+    },
+    {
+      "source": "news",
+      "label": "Students, Professors Share Mixed Reactions to Cornell’s Rollout of Free AI Tools",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYnBuY255eXRldUwzSVFhV2JtREVFNm8tZHExQkR5WjdYY2Qwdkc0c19oQlFKaGRyV0E0S2I1LWp4Z0tqVjQwZEpadnFEckY5YjZNWU1EWkl6emdkX0l4eFhPQVBCRFJSX1gtRTZpUHNneFVKSUdYZHVQczJ2TEota3BIbWV3aFFMdUl4WXVqQzN1TWpNX04yd3BlRFpOdEFJYS1mQ1hzYkdQWWZ4ZHo3ckhiTGhPZ2JzVnVuR0Rndw?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
+    },
+    {
+      "source": "news",
+      "label": "AWS Quick’s new AI-native productivity tools transform how work gets done",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iQXJBNnRUak5DazkxVFBKX0R5Mk0xU3lQWTdZdGhmVG9mNGpkUlFEYVdOUUNzMzhsN2FXd0c0X3YwYjIzZWNGOV9WUDRZeGUxZy1sQVdmMFFhNU1DSDNkTTJpRVYtUXJsSUE?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
+    },
+    {
+      "source": "news",
+      "label": "ChatGPT & Google AI favour agencies with own pages",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbHVZR1VTYUtHRXVjQUlBM0JFT0NXUVpFZjV0T1Q2b1BRSFJrWDh0Sk1uWmVxWmUwREMtMUJSQ1hUMEYwQ2RQUUVkODJIOWhRRFVTWG1yMld3WXR0a0RySFhDTGdJcUpLM0xXOUk1elk1UHVFbm11eXMwREJ4NFpXVg?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
+    },
+    {
+      "source": "news",
+      "label": "Panjab University VC Advocates Thoughtful AI Integration In Academia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2VNUk92cU5ia1pQZHU1aVZuRUs1eVVBZGlmbTdfUHc4MzBXcWhNN0VLbGpaNm80eXIyTUFJVVYybDRzb0wyM2t5MTQ3Z0lZTjBMMzU4ZXpLcEtZMUY0WV9UV1h2UGd1U2N4MnBkMDdSbjBSWW9hMHVqYWhZcXBCQkMtamNweDlUeGgxVl9HWFpxRV93NnNoMlYyMm1rM3dya2xnMmtrWXJOS2hiU3J5dUxndmHSAbcBQVVfeXFMUEZpTTRLZkJjZDU4WS1kZWEyMlpUbkNIRnZZeU1NSlp3eFBKYy1tc0c5RFNNUlVYTmo5cDJLN2RFWUE5ZUtSZXV3MVNzekVBQnRBQzR1WHJZT0d0VGRBd2tTS1dqbDBBeXhldkltejFxRmRoNW83MDNnY2V2bzItWGFHUW5MQmZTMVFFWGNkTC15SVRfQ2I2eGdNR1NOaUYzeVpTVzZCM2s4emVhMFU1QWxFTk95YnVr?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
+    },
+    {
+      "source": "news",
+      "label": "UK Oak National Academy Publishes 2025 to 2026 Annual Report on Open Curriculum and AI Tools",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWDJhZmtBNU1pMWhkUU9FMENRWWtJQ0pjUXUyX1N3Q0hUN19PaXlTcm1LQmplQUxfVTdOR0JCMm9lWFMybWt1VXpYTmxwd0RBdmhrU2JiZ3E1UG1NcDdxZkxJTzJyVVBFaUR3T1JQbXNlLWRIdnhFZ2RNbzg0SVdCcHZPOVJFNjlCZkVXbUcwdzZHaWdndm93MkhXV1BYcmJvd2c?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
     }
   ],
   "checks": [
@@ -1191,83 +1271,83 @@
     },
     {
       "source": "news",
-      "label": "If the AI bubble bursts, it could create a serious problem for health care",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDl2THRGejl5ZlktLS1UdTZfTW5Pc2s3ZHV5dkVPeTh5akttU1AtVUNWV0hZSGd4V2JEMEhlRFF6ZUt6WUFtXzdLQ2JfNTFZejh3aGcwTllaakJmanlnbXJhbkhuSUo1TExEczVlUVdoZl9nOFhSVjNsaUhJaHloVUJsOENSVVd1QkpKZlpn?oc=5",
-      "healthy": true,
-      "status": 200,
-      "method": "HEAD",
-      "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDl2THRGejl5ZlktLS1UdTZfTW5Pc2s3ZHV5dkVPeTh5akttU1AtVUNWV0hZSGd4V2JEMEhlRFF6ZUt6WUFtXzdLQ2JfNTFZejh3aGcwTllaakJmanlnbXJhbkhuSUo1TExEczVlUVdoZl9nOFhSVjNsaUhJaHloVUJsOENSVVd1QkpKZlpn?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "label": "Cars24 unveils 32 AI tools, replaces Salesforce, Zendesk",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3FTV082bnc1ZU5pRHBkSEM2QUxfdy1NVktlWDl6YzdfMVNCTkRNcVBtVFJISW9pS0FXUjViNVg0LTFZRVJNcjdaM3lYaXB6ZGxIQU5wMHNGQ2hGM1NUSHYtX3ltUGZsVWVsTmQ1ZDYyRUxrLVJVem1pX09xSzlSOFhOalpvS080N2NwTUZaMA?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
     },
     {
       "source": "news",
-      "label": "The unseen and growing threat of shadow AI",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHprXzRsVUVPM2pKVEVSbi1PeGYweUk1MnRKa2ktdlFWWmx4cjhUQ2hHZ1A4M3JtMkpYRGhRZDJJMlV3dUhvcF9pTy1WNERJUzlFSVpWUEptel9fblR2QWZrYjgzZTI0TmhSNkxNX2dhODdQUDBoUkFlOUF5VzR2WW40cDRoYUxBZEN6UnBzX2Rrc0tuX2k4?oc=5",
-      "healthy": true,
-      "status": 200,
-      "method": "HEAD",
-      "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHprXzRsVUVPM2pKVEVSbi1PeGYweUk1MnRKa2ktdlFWWmx4cjhUQ2hHZ1A4M3JtMkpYRGhRZDJJMlV3dUhvcF9pTy1WNERJUzlFSVpWUEptel9fblR2QWZrYjgzZTI0TmhSNkxNX2dhODdQUDBoUkFlOUF5VzR2WW40cDRoYUxBZEN6UnBzX2Rrc0tuX2k4?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "label": "Separating parents warned of risks of relying on AI for legal advice",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWtRQXZ6VjQtWWRlSUNKZGZKa3lxZ3BjLUpLZkgxdlltWS05bnVnZDVTY2M0OTJFZEtjTjlzQ09paHh3eFJISmRqUWYtc0Uwb1ZkWGU5VVRVWEsyZGFnNlVncFJyZmowNEFwQ1UzVUFieVlzN2tvQ3BYbTVXcDJFOGRaM1RXYmpobTdpV3NDOFlKMGxRTjNNd25n?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
     },
     {
       "source": "news",
-      "label": "Twilio adds voice AI tools to fix live call issues",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMnZkT01lRldRSnJ0dG9xYU5tTXN2Y243WktPdldYWnFtUlp5VGNtNGxTVFM1dC1FdE5UdVk4Nld2SDF4Z0F6YmtPVjQ3UE1Db2s3M1Q4eVpYYUhFVXJVZnR6R19vT2hnNmplZ2xYQXJZN19SLVBuYlJudngtbURmRVdmN3I?oc=5",
-      "healthy": true,
-      "status": 200,
-      "method": "GET",
-      "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMnZkT01lRldRSnJ0dG9xYU5tTXN2Y243WktPdldYWnFtUlp5VGNtNGxTVFM1dC1FdE5UdVk4Nld2SDF4Z0F6YmtPVjQ3UE1Db2s3M1Q4eVpYYUhFVXJVZnR6R19vT2hnNmplZ2xYQXJZN19SLVBuYlJudngtbURmRVdmN3I?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "label": "3 Ways AI Promises to Redefine Neuroendovascular Workflow and Decision Support",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN19HaE1TZ09DcFlUVDV2eHFiWU92b1MwWHRteEVGc3dRNFlQcFVzUVcwUUVoUDlObTkwY0RiNmpXbV9HNVdGSXE2M19qR2NackV5VElXdHBROWFJZGlNQWx6M0Q3d0ZNcVhTT2lxelFWX0tySjBqOVRGUVJaMml6bUM4QWk3LUotcUVjS0ZrSGVLRGR4a3c?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
     },
     {
       "source": "news",
-      "label": "South Korean Civil Servants Build 1,035 AI Tools, With 23 Teams Advancing to Finals on Nov. 25",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mYXlTQ1Q5eEZJN1lqTnkyOFpoczNkQ2htZk9jTEtlbFh4NjAwNGJkX2o4UXc1cFROU2dlbUwwN3VmemVHeUNKVTFKeVJxeHdVVGdHcDI2WUtSRS1pc2Zjc1FNSUNjUWpjVnZQT2JMd2lERUtUcHc?oc=5",
-      "healthy": true,
-      "status": 200,
-      "method": "HEAD",
-      "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mYXlTQ1Q5eEZJN1lqTnkyOFpoczNkQ2htZk9jTEtlbFh4NjAwNGJkX2o4UXc1cFROU2dlbUwwN3VmemVHeUNKVTFKeVJxeHdVVGdHcDI2WUtSRS1pc2Zjc1FNSUNjUWpjVnZQT2JMd2lERUtUcHc?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "label": "Students, Professors Share Mixed Reactions to Cornell’s Rollout of Free AI Tools",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYnBuY255eXRldUwzSVFhV2JtREVFNm8tZHExQkR5WjdYY2Qwdkc0c19oQlFKaGRyV0E0S2I1LWp4Z0tqVjQwZEpadnFEckY5YjZNWU1EWkl6emdkX0l4eFhPQVBCRFJSX1gtRTZpUHNneFVKSUdYZHVQczJ2TEota3BIbWV3aFFMdUl4WXVqQzN1TWpNX04yd3BlRFpOdEFJYS1mQ1hzYkdQWWZ4ZHo3ckhiTGhPZ2JzVnVuR0Rndw?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
     },
     {
       "source": "news",
-      "label": "How Does AI Work? Basics to Know",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oS0s2MnRadGZMUDE4OXd2SG1MZFFHdDZ6b2JYb1k4Y2VDWk04N01ZZElCSllJWTUxdWxsbkhxV1MyTlRCYmdsT2ZqQUFoZ3ZDV3YyMlNPb0c2Qm9uaVE0?oc=5",
-      "healthy": true,
-      "status": 200,
-      "method": "HEAD",
-      "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oS0s2MnRadGZMUDE4OXd2SG1MZFFHdDZ6b2JYb1k4Y2VDWk04N01ZZElCSllJWTUxdWxsbkhxV1MyTlRCYmdsT2ZqQUFoZ3ZDV3YyMlNPb0c2Qm9uaVE0?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "label": "AWS Quick’s new AI-native productivity tools transform how work gets done",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iQXJBNnRUak5DazkxVFBKX0R5Mk0xU3lQWTdZdGhmVG9mNGpkUlFEYVdOUUNzMzhsN2FXd0c0X3YwYjIzZWNGOV9WUDRZeGUxZy1sQVdmMFFhNU1DSDNkTTJpRVYtUXJsSUE?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
     },
     {
       "source": "news",
-      "label": "Vection Technologies (ASX:VR1) Combines Spatial Tools With AI for Enterprise Work",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUVNMR0FBWEpLQm9DRUxTVFJNYTRRV0pqLV82Rk4wYnFOelNyVEdOazJOLUZidkxwdzZCS2JJOTRjVGxoOU5JeWpJOTRXNjJfZVhSRHNVOTJuQm5pdGtORXBLUUpmOGVZSy1rYmRUbDdNLTc0ZzZOekhWd1Y0MjlKQzM4aVcwMURIa3VWUEprSENjRVdnOVo1T3h3RDhTMWxNSHpGOS1DSU5WVDN0SC16ODV3cHZwdGxzYkhzQ3RmclF5WFdtenlwVE1B?oc=5",
-      "healthy": true,
-      "status": 200,
-      "method": "HEAD",
-      "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUVNMR0FBWEpLQm9DRUxTVFJNYTRRV0pqLV82Rk4wYnFOelNyVEdOazJOLUZidkxwdzZCS2JJOTRjVGxoOU5JeWpJOTRXNjJfZVhSRHNVOTJuQm5pdGtORXBLUUpmOGVZSy1rYmRUbDdNLTc0ZzZOekhWd1Y0MjlKQzM4aVcwMURIa3VWUEprSENjRVdnOVo1T3h3RDhTMWxNSHpGOS1DSU5WVDN0SC16ODV3cHZwdGxzYkhzQ3RmclF5WFdtenlwVE1B?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "label": "ChatGPT & Google AI favour agencies with own pages",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbHVZR1VTYUtHRXVjQUlBM0JFT0NXUVpFZjV0T1Q2b1BRSFJrWDh0Sk1uWmVxWmUwREMtMUJSQ1hUMEYwQ2RQUUVkODJIOWhRRFVTWG1yMld3WXR0a0RySFhDTGdJcUpLM0xXOUk1elk1UHVFbm11eXMwREJ4NFpXVg?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
     },
     {
       "source": "news",
-      "label": "IS AI MAKING US THINK LESS? Brain scans suggest relying on AI for answers may weaken our use of personal knowledge and critical thinking, debating whether technology makes us smarter or simply more dependent. #DWShift",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaUhucFVJeW5pWDY1aEpmaWw3dU5Tc1VMcWNtQ0dmcGtnZDB1eEkzZV9RN1VCWXhtT2Z0a1RUa0FUY181Q2NpME1qdE02V3NKSFFwbkpjRXA0TVJ4d1FSX0J4RVVrQjVhb3pkNnNyeWlhcE5DVVNGT2F3Vkd1R09qOTFnVUNYSDkxcW5Xd2h5M1JVSGZtdDVWUDlMNzM2SDl3ZW9BMkFCWEQ3cm9VZGxwWVJSWVBIU2dLc3IwSWNMZFNuM0pBY0V0TUtFTEFMRi1QOGZHRUJtR3A?oc=5",
-      "healthy": true,
-      "status": 200,
-      "method": "HEAD",
-      "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaUhucFVJeW5pWDY1aEpmaWw3dU5Tc1VMcWNtQ0dmcGtnZDB1eEkzZV9RN1VCWXhtT2Z0a1RUa0FUY181Q2NpME1qdE02V3NKSFFwbkpjRXA0TVJ4d1FSX0J4RVVrQjVhb3pkNnNyeWlhcE5DVVNGT2F3Vkd1R09qOTFnVUNYSDkxcW5Xd2h5M1JVSGZtdDVWUDlMNzM2SDl3ZW9BMkFCWEQ3cm9VZGxwWVJSWVBIU2dLc3IwSWNMZFNuM0pBY0V0TUtFTEFMRi1QOGZHRUJtR3A?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "label": "Panjab University VC Advocates Thoughtful AI Integration In Academia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2VNUk92cU5ia1pQZHU1aVZuRUs1eVVBZGlmbTdfUHc4MzBXcWhNN0VLbGpaNm80eXIyTUFJVVYybDRzb0wyM2t5MTQ3Z0lZTjBMMzU4ZXpLcEtZMUY0WV9UV1h2UGd1U2N4MnBkMDdSbjBSWW9hMHVqYWhZcXBCQkMtamNweDlUeGgxVl9HWFpxRV93NnNoMlYyMm1rM3dya2xnMmtrWXJOS2hiU3J5dUxndmHSAbcBQVVfeXFMUEZpTTRLZkJjZDU4WS1kZWEyMlpUbkNIRnZZeU1NSlp3eFBKYy1tc0c5RFNNUlVYTmo5cDJLN2RFWUE5ZUtSZXV3MVNzekVBQnRBQzR1WHJZT0d0VGRBd2tTS1dqbDBBeXhldkltejFxRmRoNW83MDNnY2V2bzItWGFHUW5MQmZTMVFFWGNkTC15SVRfQ2I2eGdNR1NOaUYzeVpTVzZCM2s4emVhMFU1QWxFTk95YnVr?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
     },
     {
       "source": "news",
-      "label": "Why Qualitative Research Is Essential for Building Human-Centered AI",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTFMMloxUlRtOWVrUWdmWldHWU5jQnBnVFRJOTZkYmQ5anZ5TmlSN3c2ZGFJU0FLRFRZY0xLdWpFaGdBU1A4YzNGQ3JPM05qQUZGcHhvbnlUQTFrT0x1Zjk0UnlhN1VkQXZYMHkxdGVJajgyU1d5eXFTcmF4bF81YW1vTllMTEV1VXVCUGxxTWtuSzZSNUNHVTdHaVpTZmNtSV9DNVoxYWFJX2c?oc=5",
-      "healthy": true,
-      "status": 200,
-      "method": "HEAD",
-      "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTFMMloxUlRtOWVrUWdmWldHWU5jQnBnVFRJOTZkYmQ5anZ5TmlSN3c2ZGFJU0FLRFRZY0xLdWpFaGdBU1A4YzNGQ3JPM05qQUZGcHhvbnlUQTFrT0x1Zjk0UnlhN1VkQXZYMHkxdGVJajgyU1d5eXFTcmF4bF81YW1vTllMTEV1VXVCUGxxTWtuSzZSNUNHVTdHaVpTZmNtSV9DNVoxYWFJX2c?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "label": "UK Oak National Academy Publishes 2025 to 2026 Annual Report on Open Curriculum and AI Tools",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWDJhZmtBNU1pMWhkUU9FMENRWWtJQ0pjUXUyX1N3Q0hUN19PaXlTcm1LQmplQUxfVTdOR0JCMm9lWFMybWt1VXpYTmxwd0RBdmhrU2JiZ3E1UG1NcDdxZkxJTzJyVVBFaUR3T1JQbXNlLWRIdnhFZ2RNbzg0SVdCcHZPOVJFNjlCZkVXbUcwdzZHaWdndm93MkhXV1BYcmJvd2c?oc=5",
+      "healthy": false,
+      "status": null,
+      "method": "HEAD/GET",
+      "attempts": 3,
+      "error": "Timeout after 6000ms"
     }
   ]
 }
