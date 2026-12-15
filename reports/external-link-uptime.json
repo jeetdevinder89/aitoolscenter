@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:19:33.484Z",
+  "generatedAt": "2026-12-15T04:23:13.546Z",
   "timeoutMs": 6000,
   "retries": 2,
   "concurrency": 8,
@@ -497,7 +497,7 @@
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://brandstudio.com/"
+      "finalUrl": "https://stabilityai.cloudflareaccess.com/cdn-cgi/access/login/brandstudio.com?kid=5799d910b58bb5408066913668fba2f4662f3af190109a60490f349b3e895391&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImVlMjNmYzQzNjc0NzBjNTk2YzExZjBkOTkxOGQyZmJkMzEwZDRkZjcwMmNlMDQ2OTk0MWYyOWY3ZjJjMGRhYmYifQ.eyJ3b3JrZXJfaWQiOiIxN2ZkZTVkMDEzNzk0NWYzODNlNGM2NWZlNzExN2VhYSIsInR5cGUiOiJtZXRhIiwiYXVkIjoiNTc5OWQ5MTBiNThiYjU0MDgwNjY5MTM2NjhmYmEyZjQ2NjJmM2FmMTkwMTA5YTYwNDkwZjM0OWIzZTg5NTM5MSIsImhvc3RuYW1lIjoiYnJhbmRzdHVkaW8uY29tIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTczMDg4ODgsIm5iZiI6MTc5NzMwODU4OCwiaWF0IjoxNzk3MzA4NTg4LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiMzk2ODJiYzMwMjQ2NTNjMTM2NzRmMzE1NDg4MDlkNGQ4NzUwYzIyYzc0MTAxMjlkYWZkZmM3ZTc5YTIxOWY4NSJ9.Ienl9Zkh-c9tShsehsdNlLHM4VnFN1oniT_9qewlnV8L_5idNr_SqAsBULdhkqk9tp0kB2lwtjyeqC45sqA-R1oUysfVQJYskzlHUEXo1TF0HV_wFEHg8vMfkISAfFWIJF3GzyHYYIzeOIoPcB0SVYNLg8A6SHpRLjWnVzecjqRm0nLo5civ8tvY_vrM6hi3rtVso7Cgo1C9ILg-ri4Ovte5p6zazghTiv7vh3dODZRxiwIrcuZ5EsChQUzYxvJN3NEsgwFKidx6VVaqkzZWsFWbf_8Sktn0BuyppvskJMLupltjYStPYjZcriXbqDhQd8IRWI4qOSnn7rcVay3cNg&redirect_url=%2F"
     },
     {
       "source": "tool",
@@ -687,7 +687,7 @@
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://www.qlova.com/"
+      "finalUrl": "https://qlova.com/cgi-sys/suspendedpage.cgi"
     },
     {
       "source": "tool",
@@ -1191,83 +1191,83 @@
     },
     {
       "source": "news",
-      "label": "Small Business Internal AI Policy Template",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUnVJMXZnbkNkak9LTzZDWTVCNUUydGtKaHdtZlNnLVZxZDFWejgxbEZlLWdlMHhJSTFKVDVwSE9pVDJyUmxsOE9BcFJQZUNjc1NoYmJtM0IzS3NVZXNNOEl1LU5ESGh0alR0WXlBZlo3NEUtekpLQ2VRWGFuWk5jVFBaVjlXRDI2UC1iZmhadzY?oc=5",
+      "label": "Your AI Tools, Your Responsibility: How DOJ’s New AI Compliance Affects Healthcare Entities",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcDNWc2lMam5sV2drUUVqUklJeERiYkFZN0RUV0FENGU2WFpqNXlGUlZjOGJ5Yk52cGdiUF8zWFAzcFFCZlk5Z2tjT1pnbkdFWGZVdmM5Q0V0T0dFeFIzRGRQZ3lNalVRTE5YNExsSklCR1dWdExhcHZQT01nQTg1V29qUzJuLTNNLV9QeDRvREI0UmVaUnR2VVQxb21WZHlmTkVlZF9RaVRqY3lKRjBGSjI0UXlLOUhBMy14aWJNTGNOX2s2N0lzcVNjam1fNFpLbFpESjk2Rk1pV3RPRFUwalFCaUxOMENkSkJ4UFctVGl1NjdaTDFWUA?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUnVJMXZnbkNkak9LTzZDWTVCNUUydGtKaHdtZlNnLVZxZDFWejgxbEZlLWdlMHhJSTFKVDVwSE9pVDJyUmxsOE9BcFJQZUNjc1NoYmJtM0IzS3NVZXNNOEl1LU5ESGh0alR0WXlBZlo3NEUtekpLQ2VRWGFuWk5jVFBaVjlXRDI2UC1iZmhadzY?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcDNWc2lMam5sV2drUUVqUklJeERiYkFZN0RUV0FENGU2WFpqNXlGUlZjOGJ5Yk52cGdiUF8zWFAzcFFCZlk5Z2tjT1pnbkdFWGZVdmM5Q0V0T0dFeFIzRGRQZ3lNalVRTE5YNExsSklCR1dWdExhcHZQT01nQTg1V29qUzJuLTNNLV9QeDRvREI0UmVaUnR2VVQxb21WZHlmTkVlZF9RaVRqY3lKRjBGSjI0UXlLOUhBMy14aWJNTGNOX2s2N0lzcVNjam1fNFpLbFpESjk2Rk1pV3RPRFUwalFCaUxOMENkSkJ4UFctVGl1NjdaTDFWUA?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "source": "news",
-      "label": "How Italy is bringing artificial intelligence into parliamentary democracy",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2FiUEFNbFNMajRkNExWY0szQWhyVFJULVBwaS05dGktWm5Kbl9hWFRodW9pZXF6VWxkUVBRWHVOc3VvT2t4akd3WVRBYlJqMlREZDVQSWVJQzJRY2FXazVrT1dHZWJmWURvSi1XejhCSjJzbkVocERIU1ZiekxmYmRDemF4UmR4QXRzcFphYWRMTElYTGRxSVNHVmNtWWhSSE5sNw?oc=5",
+      "label": "Artificial intelligence in male reproductive medicine: applications in semen analysis, sperm selection, and sperm retrieval—a structured narrative review",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FeUxyeXdma19GNmxON0VrS3hIeUV3eUxjeTlBU3N5bEtLTGgtUnM5cVZXWWRBUjZDVEd6WFRrRExxVG5zS1YxeDNGTExHVHJ2dGVMbXplZHhuTmxZZXFR?oc=5",
       "healthy": true,
       "status": 200,
-      "method": "HEAD",
+      "method": "GET",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2FiUEFNbFNMajRkNExWY0szQWhyVFJULVBwaS05dGktWm5Kbl9hWFRodW9pZXF6VWxkUVBRWHVOc3VvT2t4akd3WVRBYlJqMlREZDVQSWVJQzJRY2FXazVrT1dHZWJmWURvSi1XejhCSjJzbkVocERIU1ZiekxmYmRDemF4UmR4QXRzcFphYWRMTElYTGRxSVNHVmNtWWhSSE5sNw?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FeUxyeXdma19GNmxON0VrS3hIeUV3eUxjeTlBU3N5bEtLTGgtUnM5cVZXWWRBUjZDVEd6WFRrRExxVG5zS1YxeDNGTExHVHJ2dGVMbXplZHhuTmxZZXFR?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "source": "news",
-      "label": "Papaya raises USD $3 million to expand AI restaurant tools",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0dCWHBIdndTV2VSclg5MFJ4LW9ybGlxX2hZUTV0TXBTNVB4c1VDZ1lZdDZmbVRvN05sLXR3dHNnd0JjX2w2ZUtHTFBxb1FZajZNVjlWYzA1N3U1Ym8zWXZqUnFzU05ZRnlnZlk2SmZIX3pld0xnNW9tNGhxa0IwVGZyYUNiVWVFVGg1Nw?oc=5",
+      "label": "First major US study of AI chatbots for teachers shows test scores increased in the districts that purchased them",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WMEJrQUtjUm5JSV9BZ2RMa2o0R0dDZDk0N0NxY2p5Z0NBLTVZSmpLNXppaHNrYXpvbFZuVVgxMUp0T2dxd2EtQW1xSE5ZVC1LR0hCTW5id1RpRDV1ZERBTU1wV0I3czlWMXhiUWItOA?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0dCWHBIdndTV2VSclg5MFJ4LW9ybGlxX2hZUTV0TXBTNVB4c1VDZ1lZdDZmbVRvN05sLXR3dHNnd0JjX2w2ZUtHTFBxb1FZajZNVjlWYzA1N3U1Ym8zWXZqUnFzU05ZRnlnZlk2SmZIX3pld0xnNW9tNGhxa0IwVGZyYUNiVWVFVGg1Nw?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WMEJrQUtjUm5JSV9BZ2RMa2o0R0dDZDk0N0NxY2p5Z0NBLTVZSmpLNXppaHNrYXpvbFZuVVgxMUp0T2dxd2EtQW1xSE5ZVC1LR0hCTW5id1RpRDV1ZERBTU1wV0I3czlWMXhiUWItOA?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "source": "news",
-      "label": "A California lawmaker wants to stop AI from being used to write the state's laws",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DdE0xV1lRSkFvams2Wkd6cU9BMlZzczNCVDN1Xy1wWF9sQVpaX2U5OXV0VE9FQVRGSHBMWHlrclFsQmIySWJHc1VmaU5VUUF1R1FWQ3RudEdkY2tzMGtvQzZFSVhIckxuYVF5cFFQUndTbVFuYXlJa0NGYjcwNXc?oc=5",
+      "label": "AI Cyberattacks: How Artificial Intelligence is making online scams, Deepfakes and hacking more dangerous",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdFpKN1Fsbkh4eEttMjBQVWZLd2pJSElmLXlsdkRnZjJUWTQ1Y2hleUtmNkk0Q3ZqX1Q1ZWxXTi1iVW9MQTVPRXBjRWxab3M5YjVCSG5HR3lObXVidHBXdE5Pc3JQdmhvaHdELWNEN19zYW04WUdwN0xsRVRmWVloaWFHbndXeEFiUkhtTk5VRkZ2UXpxN3JhOEN4b0VpYVI4Y24zYnRMel9ydGxjYnc5cG1Rb0Nud3IxWlF1cTVOR1Vvd1VDeW1sTzg5Y0RwN2ZuV0VRXzBCME9oZGpmaG5mM2ZzdGZSTlVkWDVsdk1DeHBCcU4yZ1FWN2dWY3lUZw?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DdE0xV1lRSkFvams2Wkd6cU9BMlZzczNCVDN1Xy1wWF9sQVpaX2U5OXV0VE9FQVRGSHBMWHlrclFsQmIySWJHc1VmaU5VUUF1R1FWQ3RudEdkY2tzMGtvQzZFSVhIckxuYVF5cFFQUndTbVFuYXlJa0NGYjcwNXc?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdFpKN1Fsbkh4eEttMjBQVWZLd2pJSElmLXlsdkRnZjJUWTQ1Y2hleUtmNkk0Q3ZqX1Q1ZWxXTi1iVW9MQTVPRXBjRWxab3M5YjVCSG5HR3lObXVidHBXdE5Pc3JQdmhvaHdELWNEN19zYW04WUdwN0xsRVRmWVloaWFHbndXeEFiUkhtTk5VRkZ2UXpxN3JhOEN4b0VpYVI4Y24zYnRMel9ydGxjYnc5cG1Rb0Nud3IxWlF1cTVOR1Vvd1VDeW1sTzg5Y0RwN2ZuV0VRXzBCME9oZGpmaG5mM2ZzdGZSTlVkWDVsdk1DeHBCcU4yZ1FWN2dWY3lUZw?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "source": "news",
-      "label": "Time to train humans to keep AI in check as enterprise adoption grows",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUHVxN0cyMFl2Um5DVVlONGFRVU1FbEtYektqUlJnV1NPT3ZLUW5QZE9sMXNoaUpGSUpKXzhmS3p2YnEtUy1iMzlLWktPV2lNUUhsX0xOcWc3TEdZOEU5NFlLZWFGRW5IXzIyYmszbVFEN2RfZVE4dVlyQ2tmQlRXS1VyUmNZTWhCeWRQa1ktTU5pdjdrNEZmX0I0YjcwRXNDbjNGamZzTHJGdk1hemVEb3V4MFlVMnVRXzAtelVjaG4yRl9GTXJpd3NOa3RtMHpSVFU0VXhn0gHbAUFVX3lxTE4yNThQV0NCdU9abWVNTjJzUDNWNWpyMGdxVjdGRFhHRVBFNDJ4QnNfa2kxTWQ5M3BidFZ6bzVteTdfNWV3YzU3ZkZZQ3BYa29ycGxhdUU1Rm1zcXdKQ2RrVEhyY25LSlFzX25CRXZVQm5ocndUcVEwVEI5b2FmQV9pZ0FpRWRtcUtFRi15dUlIbFBYSGFkV0ZLQVlDX2RwS0JpZlRIaVJtWDFrenc3ck15dDhnbmtfRjdfRWNYdUdTanhyYWppNHJOZ2NJLVFDTGI4bjJKMENEVW9DYw?oc=5",
+      "label": "The AI winners and losers of 2026 – from useful to just plain evil",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jZmhrRlVVVzl4cFNSaXZsLXJXbkFSV2VkWF9OdmJwYll5UWhBcFdweE05WG0xUjRubUdWa29mT05RM3A5TzlWckw0Q2RQQ3BHdmZMVUd0ZEN1QmhycTJRSW54RGhjNXc?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUHVxN0cyMFl2Um5DVVlONGFRVU1FbEtYektqUlJnV1NPT3ZLUW5QZE9sMXNoaUpGSUpKXzhmS3p2YnEtUy1iMzlLWktPV2lNUUhsX0xOcWc3TEdZOEU5NFlLZWFGRW5IXzIyYmszbVFEN2RfZVE4dVlyQ2tmQlRXS1VyUmNZTWhCeWRQa1ktTU5pdjdrNEZmX0I0YjcwRXNDbjNGamZzTHJGdk1hemVEb3V4MFlVMnVRXzAtelVjaG4yRl9GTXJpd3NOa3RtMHpSVFU0VXhn0gHbAUFVX3lxTE4yNThQV0NCdU9abWVNTjJzUDNWNWpyMGdxVjdGRFhHRVBFNDJ4QnNfa2kxTWQ5M3BidFZ6bzVteTdfNWV3YzU3ZkZZQ3BYa29ycGxhdUU1Rm1zcXdKQ2RrVEhyY25LSlFzX25CRXZVQm5ocndUcVEwVEI5b2FmQV9pZ0FpRWRtcUtFRi15dUlIbFBYSGFkV0ZLQVlDX2RwS0JpZlRIaVJtWDFrenc3ck15dDhnbmtfRjdfRWNYdUdTanhyYWppNHJOZ2NJLVFDTGI4bjJKMENEVW9DYw?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jZmhrRlVVVzl4cFNSaXZsLXJXbkFSV2VkWF9OdmJwYll5UWhBcFdweE05WG0xUjRubUdWa29mT05RM3A5TzlWckw0Q2RQQ3BHdmZMVUd0ZEN1QmhycTJRSW54RGhjNXc?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "source": "news",
-      "label": "Palantir deploys AI tools in 5-year tie-up with Italian drug ingredients maker FIS",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOekhkLWJPbmpwZUk2UTN0SUdNaVhnS0M3NU1iOTh0VUF1UWg5VTlJM2Q3ZlRKVXBXZkdxaXMzTHRiXzM2NVF1R2M3U1pPYS1CRUZ1QnZUQUREZFdRZEJPU2M2aFk5VFQtWFp3S1VNOWV5MUxUZk9Qb1ptRFV1Wkh1UVVGM0JxT29YNHJod3pqcUhuNDZwel93VERyVWw2VXc3UFRLWm9LeW9fUVk?oc=5",
+      "label": "Greece's State IT Attack: What the AI Claim Rests On",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1RBX216S2dGNDdDcnRqUlZxeWxHUC16NzJTMk5VTGJiVlo0b1dqRVF2YkZmczB1czZnN0UtTXNEYjY1RVk4VnI4VzNDTFhEa0pVVE1LRUdKbEp6ODZpOVJ4YU9mZnliTThLNlZ6eDJqcl95YThDUE82TE5Tc2kxOTVCQ1NKZ21Hb2RoUkhDbFc?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOekhkLWJPbmpwZUk2UTN0SUdNaVhnS0M3NU1iOTh0VUF1UWg5VTlJM2Q3ZlRKVXBXZkdxaXMzTHRiXzM2NVF1R2M3U1pPYS1CRUZ1QnZUQUREZFdRZEJPU2M2aFk5VFQtWFp3S1VNOWV5MUxUZk9Qb1ptRFV1Wkh1UVVGM0JxT29YNHJod3pqcUhuNDZwel93VERyVWw2VXc3UFRLWm9LeW9fUVk?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1RBX216S2dGNDdDcnRqUlZxeWxHUC16NzJTMk5VTGJiVlo0b1dqRVF2YkZmczB1czZnN0UtTXNEYjY1RVk4VnI4VzNDTFhEa0pVVE1LRUdKbEp6ODZpOVJ4YU9mZnliTThLNlZ6eDJqcl95YThDUE82TE5Tc2kxOTVCQ1NKZ21Hb2RoUkhDbFc?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "source": "news",
-      "label": "YouTube bars AI-generated music from subscription royalty payouts, rolls out tool to detect AI voice clones",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORDJPSTEyMDgtQlJZdWFycWtlSWJNZTk4eDd6NUlJeTMwU3pTZ1Brd0RQcEJub2ZUa1Rpa3BTV0V6dnloUE9qU0ExWkhVMnFsNGw5VzBiREVPS1pBeWwtTnRVdkQ1STdRZjJIb1ZCSF84cW5SbDFxdXNjOW03TE1yaTZaZFFFaVJYSWRJVXBhYUJQNFRvMkdvcTgtcmhNUXl2Q1pCRUllQ2pIWXk4M3ZrOEtpRGdmVFRkWlVrV09fR2lKWTd0YlV2bHFkdDNMX05hTHltQjU0Rkp0VlV1UWtic2Y3R1VHSUlUTkVZbWV1SdIB9AFBVV95cUxNOWxENXN1V1JQNHNhdENTdXQyalNDTTRKdU05S0VGdHVLM3hoOFM1UHRzSmd3eU1qQnI4dk1vakhvcV9QWjhqMmViQ293N0t1TmsyM09YVkVnY3RLUmVmU1ZmWW9nbFZVQ0hzc0NvQlhCTGZoLWVCV3JKT2dNSlhSN0RtRU9NQ3gxVWlseTJNenJTbHAyaVU5QzlqS0liWHp0UmlfNnBhd1lUTEM5cVp0RFRHbUt2ODJYQ0Y1bWdnZXFGX0kxN2NoNDRBZWhBZUt4eC1zVnctSHFxZUtTbGV0NzZvamVoTjVrQXctR0dmcldiZFZW?oc=5",
+      "label": "Bioscope.ai teams up with Doctor’s Data on clinical AI tools",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRFhhSF9GQTFqOHRKVUh2Y3kxc1RLZnFiYmNVVkRUSV8tX0hPbDA5SEVoc2JWTzEzS1gybDJEQU12WmhVOTFhWE5XaGd3bzFGTDBBeFpiamhYWXZucERfdUhfbTRkQVQzRW5rWkRDdHpyMU11WFV2dTdrcDZ6OXVZb1BTNA?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORDJPSTEyMDgtQlJZdWFycWtlSWJNZTk4eDd6NUlJeTMwU3pTZ1Brd0RQcEJub2ZUa1Rpa3BTV0V6dnloUE9qU0ExWkhVMnFsNGw5VzBiREVPS1pBeWwtTnRVdkQ1STdRZjJIb1ZCSF84cW5SbDFxdXNjOW03TE1yaTZaZFFFaVJYSWRJVXBhYUJQNFRvMkdvcTgtcmhNUXl2Q1pCRUllQ2pIWXk4M3ZrOEtpRGdmVFRkWlVrV09fR2lKWTd0YlV2bHFkdDNMX05hTHltQjU0Rkp0VlV1UWtic2Y3R1VHSUlUTkVZbWV1SdIB9AFBVV95cUxNOWxENXN1V1JQNHNhdENTdXQyalNDTTRKdU05S0VGdHVLM3hoOFM1UHRzSmd3eU1qQnI4dk1vakhvcV9QWjhqMmViQ293N0t1TmsyM09YVkVnY3RLUmVmU1ZmWW9nbFZVQ0hzc0NvQlhCTGZoLWVCV3JKT2dNSlhSN0RtRU9NQ3gxVWlseTJNenJTbHAyaVU5QzlqS0liWHp0UmlfNnBhd1lUTEM5cVp0RFRHbUt2ODJYQ0Y1bWdnZXFGX0kxN2NoNDRBZWhBZUt4eC1zVnctSHFxZUtTbGV0NzZvamVoTjVrQXctR0dmcldiZFZW?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRFhhSF9GQTFqOHRKVUh2Y3kxc1RLZnFiYmNVVkRUSV8tX0hPbDA5SEVoc2JWTzEzS1gybDJEQU12WmhVOTFhWE5XaGd3bzFGTDBBeFpiamhYWXZucERfdUhfbTRkQVQzRW5rWkRDdHpyMU11WFV2dTdrcDZ6OXVZb1BTNA?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "source": "news",
-      "label": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWWV4MmEyY0M1UC1QSHNFM1VidFFNMHR5aDljemZiVGlrRUlHUTVsS1pCOHp3TnMzTmVVZTJtUk0zdlJxS0FZMVRtWXIxWXJNbU1LR0IzckwtMEo1UEg5U2VmUThEcktJSHpZZURBbmtPRUFiSUtZUFVLUlpqZk9nYnRpTdIBgwFBVV95cUxOWWV4MmEyY0M1UC1QSHNFM1VidFFNMHR5aDljemZiVGlrRUlHUTVsS1pCOHp3TnMzTmVVZTJtUk0zdlJxS0FZMVRtWXIxWXJNbU1LR0IzckwtMEo1UEg5U2VmUThEcktJSHpZZURBbmtPRUFiSUtZUFVLUlpqZk9nYnRpTQ?oc=5",
+      "label": "Study casts new light on how users build trust in emotional support from generative AI",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVUjdDTm1uLU9qYnRaUzh1MjExSE94WHlvQmRkVkhnSXZab0RVY0NYMTN0alFyaFY0M1FGNzd5R1pwaVFxM1NXTDEwWUZ4bFBnTFEzbXJCR2ttX3NlY0h0LWMyQTFFaVNJVjh2S3R0ZzZrS3JLUDAwU253?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWWV4MmEyY0M1UC1QSHNFM1VidFFNMHR5aDljemZiVGlrRUlHUTVsS1pCOHp3TnMzTmVVZTJtUk0zdlJxS0FZMVRtWXIxWXJNbU1LR0IzckwtMEo1UEg5U2VmUThEcktJSHpZZURBbmtPRUFiSUtZUFVLUlpqZk9nYnRpTdIBgwFBVV95cUxOWWV4MmEyY0M1UC1QSHNFM1VidFFNMHR5aDljemZiVGlrRUlHUTVsS1pCOHp3TnMzTmVVZTJtUk0zdlJxS0FZMVRtWXIxWXJNbU1LR0IzckwtMEo1UEg5U2VmUThEcktJSHpZZURBbmtPRUFiSUtZUFVLUlpqZk9nYnRpTQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVUjdDTm1uLU9qYnRaUzh1MjExSE94WHlvQmRkVkhnSXZab0RVY0NYMTN0alFyaFY0M1FGNzd5R1pwaVFxM1NXTDEwWUZ4bFBnTFEzbXJCR2ttX3NlY0h0LWMyQTFFaVNJVjh2S3R0ZzZrS3JLUDAwU253?oc=5&hl=en-US&gl=US&ceid=US:en"
     }
   ]
 }
