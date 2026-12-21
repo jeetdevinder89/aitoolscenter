@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:23:13.546Z",
+  "generatedAt": "2026-12-21T17:30:01.197Z",
   "timeoutMs": 6000,
   "retries": 2,
   "concurrency": 8,
@@ -497,7 +497,7 @@
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://stabilityai.cloudflareaccess.com/cdn-cgi/access/login/brandstudio.com?kid=5799d910b58bb5408066913668fba2f4662f3af190109a60490f349b3e895391&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImVlMjNmYzQzNjc0NzBjNTk2YzExZjBkOTkxOGQyZmJkMzEwZDRkZjcwMmNlMDQ2OTk0MWYyOWY3ZjJjMGRhYmYifQ.eyJ3b3JrZXJfaWQiOiIxN2ZkZTVkMDEzNzk0NWYzODNlNGM2NWZlNzExN2VhYSIsInR5cGUiOiJtZXRhIiwiYXVkIjoiNTc5OWQ5MTBiNThiYjU0MDgwNjY5MTM2NjhmYmEyZjQ2NjJmM2FmMTkwMTA5YTYwNDkwZjM0OWIzZTg5NTM5MSIsImhvc3RuYW1lIjoiYnJhbmRzdHVkaW8uY29tIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTczMDg4ODgsIm5iZiI6MTc5NzMwODU4OCwiaWF0IjoxNzk3MzA4NTg4LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiMzk2ODJiYzMwMjQ2NTNjMTM2NzRmMzE1NDg4MDlkNGQ4NzUwYzIyYzc0MTAxMjlkYWZkZmM3ZTc5YTIxOWY4NSJ9.Ienl9Zkh-c9tShsehsdNlLHM4VnFN1oniT_9qewlnV8L_5idNr_SqAsBULdhkqk9tp0kB2lwtjyeqC45sqA-R1oUysfVQJYskzlHUEXo1TF0HV_wFEHg8vMfkISAfFWIJF3GzyHYYIzeOIoPcB0SVYNLg8A6SHpRLjWnVzecjqRm0nLo5civ8tvY_vrM6hi3rtVso7Cgo1C9ILg-ri4Ovte5p6zazghTiv7vh3dODZRxiwIrcuZ5EsChQUzYxvJN3NEsgwFKidx6VVaqkzZWsFWbf_8Sktn0BuyppvskJMLupltjYStPYjZcriXbqDhQd8IRWI4qOSnn7rcVay3cNg&redirect_url=%2F"
+      "finalUrl": "https://brandstudio.com/"
     },
     {
       "source": "tool",
@@ -1191,83 +1191,83 @@
     },
     {
       "source": "news",
-      "label": "Your AI Tools, Your Responsibility: How DOJ’s New AI Compliance Affects Healthcare Entities",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcDNWc2lMam5sV2drUUVqUklJeERiYkFZN0RUV0FENGU2WFpqNXlGUlZjOGJ5Yk52cGdiUF8zWFAzcFFCZlk5Z2tjT1pnbkdFWGZVdmM5Q0V0T0dFeFIzRGRQZ3lNalVRTE5YNExsSklCR1dWdExhcHZQT01nQTg1V29qUzJuLTNNLV9QeDRvREI0UmVaUnR2VVQxb21WZHlmTkVlZF9RaVRqY3lKRjBGSjI0UXlLOUhBMy14aWJNTGNOX2s2N0lzcVNjam1fNFpLbFpESjk2Rk1pV3RPRFUwalFCaUxOMENkSkJ4UFctVGl1NjdaTDFWUA?oc=5",
+      "label": "What is Artex, the AI hacking tool linked to global surge in cyberattacks?",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOXNRNTRzU2VBMmlhdG9DdnlsNnpvQ3lscHRvQk1jYWVGbW9yZnpoYUlRYUliQXo0NElhS1plVm9WQ1JxaUlmc2pveTlyZHAyZnF0MDg1bnVoUmxnM2hHVzdudW9yeW1wcTNHVXRGMF9SNDExRDd3ZXJ4Z01JX1ZLWDhxSThNc3ZDUUI3MlRYeHRqVjlpRWM5VXRfcFY4dXN5WkdnVFc3NE5WZTZjS24wY2wwTUF2UEVHX25ONnE4Q1NJUjNkTlRZX1hONFBfaF9kSDZEbDZIWUNzdkEyWmxRNnNiWEJhUzNyb0F2R25JeGgxQXPSAfgBQVVfeXFMUDlPQ1BIcjRUX01HRktORGh1SlQ5RkhoekhBTDQ0SVJ0YzE1VDVCamV1MEoyTXdFdEEzUVltSXUxVFBWVi1sS1BGQWtZZ3JVQnRwZktTSjhnVmNhNzNGQ25JbWxuNUFUemE2S1AzR0NnT1FGcU9DcVVGc3JwdFdLQ0F4UUo4SHJuTU5HeFpYRHZDanEtSGRsZUllVTVxZkVfMUNqanBPY3k5Xzd4dy1LNzk4dzM3enJqN04zSUI5bHdzRjJfQTJDRGJ2cWtFYUFJam5JVzFKQ2xHZWJRQnVFem0wYzNLd1lzckhnVDRjZmIzTHRFNVp5Rkg?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcDNWc2lMam5sV2drUUVqUklJeERiYkFZN0RUV0FENGU2WFpqNXlGUlZjOGJ5Yk52cGdiUF8zWFAzcFFCZlk5Z2tjT1pnbkdFWGZVdmM5Q0V0T0dFeFIzRGRQZ3lNalVRTE5YNExsSklCR1dWdExhcHZQT01nQTg1V29qUzJuLTNNLV9QeDRvREI0UmVaUnR2VVQxb21WZHlmTkVlZF9RaVRqY3lKRjBGSjI0UXlLOUhBMy14aWJNTGNOX2s2N0lzcVNjam1fNFpLbFpESjk2Rk1pV3RPRFUwalFCaUxOMENkSkJ4UFctVGl1NjdaTDFWUA?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOXNRNTRzU2VBMmlhdG9DdnlsNnpvQ3lscHRvQk1jYWVGbW9yZnpoYUlRYUliQXo0NElhS1plVm9WQ1JxaUlmc2pveTlyZHAyZnF0MDg1bnVoUmxnM2hHVzdudW9yeW1wcTNHVXRGMF9SNDExRDd3ZXJ4Z01JX1ZLWDhxSThNc3ZDUUI3MlRYeHRqVjlpRWM5VXRfcFY4dXN5WkdnVFc3NE5WZTZjS24wY2wwTUF2UEVHX25ONnE4Q1NJUjNkTlRZX1hONFBfaF9kSDZEbDZIWUNzdkEyWmxRNnNiWEJhUzNyb0F2R25JeGgxQXPSAfgBQVVfeXFMUDlPQ1BIcjRUX01HRktORGh1SlQ5RkhoekhBTDQ0SVJ0YzE1VDVCamV1MEoyTXdFdEEzUVltSXUxVFBWVi1sS1BGQWtZZ3JVQnRwZktTSjhnVmNhNzNGQ25JbWxuNUFUemE2S1AzR0NnT1FGcU9DcVVGc3JwdFdLQ0F4UUo4SHJuTU5HeFpYRHZDanEtSGRsZUllVTVxZkVfMUNqanBPY3k5Xzd4dy1LNzk4dzM3enJqN04zSUI5bHdzRjJfQTJDRGJ2cWtFYUFJam5JVzFKQ2xHZWJRQnVFem0wYzNLd1lzckhnVDRjZmIzTHRFNVp5Rkg?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "source": "news",
-      "label": "Artificial intelligence in male reproductive medicine: applications in semen analysis, sperm selection, and sperm retrieval—a structured narrative review",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FeUxyeXdma19GNmxON0VrS3hIeUV3eUxjeTlBU3N5bEtLTGgtUnM5cVZXWWRBUjZDVEd6WFRrRExxVG5zS1YxeDNGTExHVHJ2dGVMbXplZHhuTmxZZXFR?oc=5",
-      "healthy": true,
-      "status": 200,
-      "method": "GET",
-      "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FeUxyeXdma19GNmxON0VrS3hIeUV3eUxjeTlBU3N5bEtLTGgtUnM5cVZXWWRBUjZDVEd6WFRrRExxVG5zS1YxeDNGTExHVHJ2dGVMbXplZHhuTmxZZXFR?oc=5&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "source": "news",
-      "label": "First major US study of AI chatbots for teachers shows test scores increased in the districts that purchased them",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WMEJrQUtjUm5JSV9BZ2RMa2o0R0dDZDk0N0NxY2p5Z0NBLTVZSmpLNXppaHNrYXpvbFZuVVgxMUp0T2dxd2EtQW1xSE5ZVC1LR0hCTW5id1RpRDV1ZERBTU1wV0I3czlWMXhiUWItOA?oc=5",
+      "label": "Affordable AI with Catnip | Powerful AI Without the Premium Price Tag",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUx6eU9lVXVBOGFpOWplbUlrbjRveldWRnJTOWpQQjVCaVNLMmlNLVRfWGNkWV9xVzNmYVQ1ZU1KWFlscjlrWVNLRHVXa2tiMEtodFM0bFVwVFpfRkc0M2FHNjVBTEpDREVPNnc2ejNWSW5oUXg0azJvOUxYajJUT08tNGxCaWNLQVlVdWppN0dFa1VYNXBpbFo2bWpUVlFoYUVBSHpoRHJNalJGQkd5ZXBVVjdLU2k5dmZuRHV0dHBKclFRR2pGakZQenY1ekVo?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WMEJrQUtjUm5JSV9BZ2RMa2o0R0dDZDk0N0NxY2p5Z0NBLTVZSmpLNXppaHNrYXpvbFZuVVgxMUp0T2dxd2EtQW1xSE5ZVC1LR0hCTW5id1RpRDV1ZERBTU1wV0I3czlWMXhiUWItOA?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUx6eU9lVXVBOGFpOWplbUlrbjRveldWRnJTOWpQQjVCaVNLMmlNLVRfWGNkWV9xVzNmYVQ1ZU1KWFlscjlrWVNLRHVXa2tiMEtodFM0bFVwVFpfRkc0M2FHNjVBTEpDREVPNnc2ejNWSW5oUXg0azJvOUxYajJUT08tNGxCaWNLQVlVdWppN0dFa1VYNXBpbFo2bWpUVlFoYUVBSHpoRHJNalJGQkd5ZXBVVjdLU2k5dmZuRHV0dHBKclFRR2pGakZQenY1ekVo?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "source": "news",
-      "label": "AI Cyberattacks: How Artificial Intelligence is making online scams, Deepfakes and hacking more dangerous",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdFpKN1Fsbkh4eEttMjBQVWZLd2pJSElmLXlsdkRnZjJUWTQ1Y2hleUtmNkk0Q3ZqX1Q1ZWxXTi1iVW9MQTVPRXBjRWxab3M5YjVCSG5HR3lObXVidHBXdE5Pc3JQdmhvaHdELWNEN19zYW04WUdwN0xsRVRmWVloaWFHbndXeEFiUkhtTk5VRkZ2UXpxN3JhOEN4b0VpYVI4Y24zYnRMel9ydGxjYnc5cG1Rb0Nud3IxWlF1cTVOR1Vvd1VDeW1sTzg5Y0RwN2ZuV0VRXzBCME9oZGpmaG5mM2ZzdGZSTlVkWDVsdk1DeHBCcU4yZ1FWN2dWY3lUZw?oc=5",
+      "label": "From Traditional Technical Interviews to AI-Era Hiring: Transforming the Evaluation Framework",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRm1VMW9CMEhQc2dKeG1iR0N1c3JJWGRBbjUyMFd0SnhSVEVxdFd4bHdTZGpTWGtrdWwwczVlVUdmTWF2QlJNSWJleVBWYjZBZl9JTDRzUDRNZXNsMmpGSUlCUldQdnR6WVFjbkxnUFBkZGRMWW9PQ0pYcW81TC1Wcl9XZk96aEFSbkR6VlJLZE5xWkVxRkNhZFlJcXk4SE1haG5xcE94MWd0aGp0ZEVNNDFVank1X2RUWlFhVzRGaV9LdTQ?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdFpKN1Fsbkh4eEttMjBQVWZLd2pJSElmLXlsdkRnZjJUWTQ1Y2hleUtmNkk0Q3ZqX1Q1ZWxXTi1iVW9MQTVPRXBjRWxab3M5YjVCSG5HR3lObXVidHBXdE5Pc3JQdmhvaHdELWNEN19zYW04WUdwN0xsRVRmWVloaWFHbndXeEFiUkhtTk5VRkZ2UXpxN3JhOEN4b0VpYVI4Y24zYnRMel9ydGxjYnc5cG1Rb0Nud3IxWlF1cTVOR1Vvd1VDeW1sTzg5Y0RwN2ZuV0VRXzBCME9oZGpmaG5mM2ZzdGZSTlVkWDVsdk1DeHBCcU4yZ1FWN2dWY3lUZw?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRm1VMW9CMEhQc2dKeG1iR0N1c3JJWGRBbjUyMFd0SnhSVEVxdFd4bHdTZGpTWGtrdWwwczVlVUdmTWF2QlJNSWJleVBWYjZBZl9JTDRzUDRNZXNsMmpGSUlCUldQdnR6WVFjbkxnUFBkZGRMWW9PQ0pYcW81TC1Wcl9XZk96aEFSbkR6VlJLZE5xWkVxRkNhZFlJcXk4SE1haG5xcE94MWd0aGp0ZEVNNDFVank1X2RUWlFhVzRGaV9LdTQ?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "source": "news",
-      "label": "The AI winners and losers of 2026 – from useful to just plain evil",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jZmhrRlVVVzl4cFNSaXZsLXJXbkFSV2VkWF9OdmJwYll5UWhBcFdweE05WG0xUjRubUdWa29mT05RM3A5TzlWckw0Q2RQQ3BHdmZMVUd0ZEN1QmhycTJRSW54RGhjNXc?oc=5",
+      "label": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jZmhrRlVVVzl4cFNSaXZsLXJXbkFSV2VkWF9OdmJwYll5UWhBcFdweE05WG0xUjRubUdWa29mT05RM3A5TzlWckw0Q2RQQ3BHdmZMVUd0ZEN1QmhycTJRSW54RGhjNXc?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "source": "news",
-      "label": "Greece's State IT Attack: What the AI Claim Rests On",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1RBX216S2dGNDdDcnRqUlZxeWxHUC16NzJTMk5VTGJiVlo0b1dqRVF2YkZmczB1czZnN0UtTXNEYjY1RVk4VnI4VzNDTFhEa0pVVE1LRUdKbEp6ODZpOVJ4YU9mZnliTThLNlZ6eDJqcl95YThDUE82TE5Tc2kxOTVCQ1NKZ21Hb2RoUkhDbFc?oc=5",
+      "label": "Sheshi AI Brings Architecture and Artificial Intelligence Together for the Future of Finance",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeXR0clN3WW56Q2g2RlBZdUpMU1Ewcy1ic3NWWi1Zbm41cmNJVXptZHJFaDRQMDlWWkw2cW1Wa0h3QlhlX0R6LS04NV92cFlrT3JMQVFOR2wySnZvV09oN2c4a255eW9MN3JRNUJZTlU1azliSVk0NktsMUZ0c3VSQThJVFl4aUN5TkU0NHhGOFJnYWFpVjFUNXZOb1FLU2FHWFA5VnhHT3p3M3k5QU5MUV9OMUJZRF9aczloYWoyc0p5d3UtLThmeXBYTHNybzEtUXfSAdYBQVVfeXFMTkFIbzNuakZLeHFMZXN4SmpPSTBzbHo2a1h4d0plcnRmVE83d00zRkJRVVhCZlY0eWlHZmZNVTAwWkczVHdPR2JFVTB6Wm11SFNQRnhjMmVvWXNDX3V4NGM5bjV5VE96ZWNnYjFOVURHU1pVdEpYbU52LXpDUzVPUERTN3BnbHlxYXFZWVBWSG00V1dOYkFreHphVm1IQjJyNTRTem1qSVhGVUVMOU5ISFhkODNIeFFfbjI2aDEwaXp2aUUybWVucV9FcWVoc3NOa1AteGpLQQ?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1RBX216S2dGNDdDcnRqUlZxeWxHUC16NzJTMk5VTGJiVlo0b1dqRVF2YkZmczB1czZnN0UtTXNEYjY1RVk4VnI4VzNDTFhEa0pVVE1LRUdKbEp6ODZpOVJ4YU9mZnliTThLNlZ6eDJqcl95YThDUE82TE5Tc2kxOTVCQ1NKZ21Hb2RoUkhDbFc?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeXR0clN3WW56Q2g2RlBZdUpMU1Ewcy1ic3NWWi1Zbm41cmNJVXptZHJFaDRQMDlWWkw2cW1Wa0h3QlhlX0R6LS04NV92cFlrT3JMQVFOR2wySnZvV09oN2c4a255eW9MN3JRNUJZTlU1azliSVk0NktsMUZ0c3VSQThJVFl4aUN5TkU0NHhGOFJnYWFpVjFUNXZOb1FLU2FHWFA5VnhHT3p3M3k5QU5MUV9OMUJZRF9aczloYWoyc0p5d3UtLThmeXBYTHNybzEtUXfSAdYBQVVfeXFMTkFIbzNuakZLeHFMZXN4SmpPSTBzbHo2a1h4d0plcnRmVE83d00zRkJRVVhCZlY0eWlHZmZNVTAwWkczVHdPR2JFVTB6Wm11SFNQRnhjMmVvWXNDX3V4NGM5bjV5VE96ZWNnYjFOVURHU1pVdEpYbU52LXpDUzVPUERTN3BnbHlxYXFZWVBWSG00V1dOYkFreHphVm1IQjJyNTRTem1qSVhGVUVMOU5ISFhkODNIeFFfbjI2aDEwaXp2aUUybWVucV9FcWVoc3NOa1AteGpLQQ?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "source": "news",
-      "label": "Bioscope.ai teams up with Doctor’s Data on clinical AI tools",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRFhhSF9GQTFqOHRKVUh2Y3kxc1RLZnFiYmNVVkRUSV8tX0hPbDA5SEVoc2JWTzEzS1gybDJEQU12WmhVOTFhWE5XaGd3bzFGTDBBeFpiamhYWXZucERfdUhfbTRkQVQzRW5rWkRDdHpyMU11WFV2dTdrcDZ6OXVZb1BTNA?oc=5",
+      "label": "Nearly half of Europeans used generative AI tools in 2026 as adoption surged: Eurostat",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU0VkSlBYWHFtaDh2dGFrbFNsb0MwUU56aGNVeWN1WWpabURJQmFHMHpBUXQyY0M5YngtU1drUWpncW1FRzNnSnZTTVZ3WlBGM1JqbzVMRWg5MnFRZ3liekhRbjk3QVRtWGNqd0puX2t4Ry12RWx6SDZBU3hCUFo0b09zXzA4MmZnaEFMUl9iRGREMlB2cF9pYlF1LWJ2OHMxVzhrLUZiQmpxRWN1R3NiZXhpQ3F6NlExZUJhSVpYUldOZkk?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRFhhSF9GQTFqOHRKVUh2Y3kxc1RLZnFiYmNVVkRUSV8tX0hPbDA5SEVoc2JWTzEzS1gybDJEQU12WmhVOTFhWE5XaGd3bzFGTDBBeFpiamhYWXZucERfdUhfbTRkQVQzRW5rWkRDdHpyMU11WFV2dTdrcDZ6OXVZb1BTNA?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU0VkSlBYWHFtaDh2dGFrbFNsb0MwUU56aGNVeWN1WWpabURJQmFHMHpBUXQyY0M5YngtU1drUWpncW1FRzNnSnZTTVZ3WlBGM1JqbzVMRWg5MnFRZ3liekhRbjk3QVRtWGNqd0puX2t4Ry12RWx6SDZBU3hCUFo0b09zXzA4MmZnaEFMUl9iRGREMlB2cF9pYlF1LWJ2OHMxVzhrLUZiQmpxRWN1R3NiZXhpQ3F6NlExZUJhSVpYUldOZkk?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "source": "news",
-      "label": "Study casts new light on how users build trust in emotional support from generative AI",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVUjdDTm1uLU9qYnRaUzh1MjExSE94WHlvQmRkVkhnSXZab0RVY0NYMTN0alFyaFY0M1FGNzd5R1pwaVFxM1NXTDEwWUZ4bFBnTFEzbXJCR2ttX3NlY0h0LWMyQTFFaVNJVjh2S3R0ZzZrS3JLUDAwU253?oc=5",
+      "label": "How Artificial Intelligence is Finding its Place in Commercial Real Estate",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ003WnNKQjl3MWJBSXY2ZmxVQTk1bU5HamJTZnJPaGdNalZCQmlSYlhqRTBDUjJIeEdkUGtuVHVMZHRoczZVUWN6dHhKTUJ1bmxLaDIwYXhlb0tJSDJ1d3JsNktJUFNLa1pGaUp4TWluUm9CQ1Z2WXBfTGVqRWxhZkxscFJ0VGhTSUpVbE9NN05mazM4ZXRhUFB3VXJNU2xha0tGNGM5X3U4YkhjS0wxbzZLeGhRWnR5VEU0emRVd0prUTU5?oc=5",
       "healthy": true,
       "status": 200,
       "method": "HEAD",
       "attempts": 1,
-      "finalUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVUjdDTm1uLU9qYnRaUzh1MjExSE94WHlvQmRkVkhnSXZab0RVY0NYMTN0alFyaFY0M1FGNzd5R1pwaVFxM1NXTDEwWUZ4bFBnTFEzbXJCR2ttX3NlY0h0LWMyQTFFaVNJVjh2S3R0ZzZrS3JLUDAwU253?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "finalUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ003WnNKQjl3MWJBSXY2ZmxVQTk1bU5HamJTZnJPaGdNalZCQmlSYlhqRTBDUjJIeEdkUGtuVHVMZHRoczZVUWN6dHhKTUJ1bmxLaDIwYXhlb0tJSDJ1d3JsNktJUFNLa1pGaUp4TWluUm9CQ1Z2WXBfTGVqRWxhZkxscFJ0VGhTSUpVbE9NN05mazM4ZXRhUFB3VXJNU2xha0tGNGM5X3U4YkhjS0wxbzZLeGhRWnR5VEU0emRVd0prUTU5?oc=5&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "source": "news",
+      "label": "How one AI tool is fuelling the 'chaos phase of cyber-security'",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNFhmRmpLZFVEZEZ4YWJCQk5TVFJiUmU1dDRNSnNFMDJQWTNvZzUtWTQ1cWtRS0NNZGw5cWktVEZfQWJWVjlCMHROSGVvalE2MDM4M21GZWhaZWM?oc=5",
+      "healthy": true,
+      "status": 200,
+      "method": "HEAD",
+      "attempts": 1,
+      "finalUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNFhmRmpLZFVEZEZ4YWJCQk5TVFJiUmU1dDRNSnNFMDJQWTNvZzUtWTQ1cWtRS0NNZGw5cWktVEZfQWJWVjlCMHROSGVvalE2MDM4M21GZWhaZWM?oc=5&hl=en-US&gl=US&ceid=US:en"
     }
   ]
 }
